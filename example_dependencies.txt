@@ -1,0 +1,129 @@
+================================================================================
+АНАЛИЗ ЗАВИСИМОСТЕЙ ФАЙЛА: example.py
+================================================================================
+
+📦 ИМПОРТИРОВАННЫЕ МОДУЛИ:
+  • collections.defaultdict - Импорт: collections.defaultdict
+  • os - Импорт модуля: os
+  • sys - Импорт модуля: sys
+
+🏗️  КЛАССЫ:
+  • __main__.DataProcessor
+    📝 Класс: DataProcessor
+Класс для обработки данных
+    📎 Зависит от: __main__.DataProcessor.__init__, __main__.DataProcessor.process
+
+🔧 ФУНКЦИИ:
+  • __main__.DataProcessor.__init__
+    📝 Функция: __init__
+Функция без описания
+    📎 Зависит от: __main__.DataProcessor.__init__.data, __main__.DataProcessor.__init__.self, data
+  • __main__.DataProcessor.process
+    📝 Функция: process
+Обработка данных
+    📎 Зависит от: __main__.DataProcessor.process.processed, __main__.DataProcessor.process.result, __main__.DataProcessor.process.self, calculate_sum, processed, result, result.append, self
+  • __main__.calculate_sum
+    📝 Функция: calculate_sum
+Функция для вычисления суммы
+    📎 Зависит от: GLOBAL_CONSTANT, __main__.calculate_sum.a, __main__.calculate_sum.b, a, b
+  • __main__.main
+    📝 Функция: main
+Главная функция
+    📎 Зависит от: DataProcessor, __main__.main.data, __main__.main.processor, __main__.main.results, print, processor.process, results
+
+📊 ПЕРЕМЕННЫЕ:
+  • __main__.DataProcessor.__init__.data
+    📝 Локальная переменная: data
+  • __main__.DataProcessor.__init__.self
+    📝 Локальная переменная: self
+  • __main__.DataProcessor.process.processed
+    📝 Переменная: processed
+  • __main__.DataProcessor.process.result
+    📝 Переменная: result
+  • __main__.DataProcessor.process.self
+    📝 Локальная переменная: self
+  • __main__.GLOBAL_CONSTANT
+    📝 Переменная: GLOBAL_CONSTANT
+  • __main__.calculate_sum.a
+    📝 Локальная переменная: a
+  • __main__.calculate_sum.b
+    📝 Локальная переменная: b
+  • __main__.main.data
+    📝 Переменная: data
+  • __main__.main.processor
+    📝 Переменная: processor
+  • __main__.main.results
+    📝 Переменная: results
+
+🔄 ОБЩИЕ ЗАВИСИМОСТИ МОДУЛЯ:
+  Модуль зависит от: __main__.DataProcessor, __main__.GLOBAL_CONSTANT, __main__.calculate_sum, __main__.main, __name__, collections.defaultdict, main, os, sys
+
+================================================================================
+DOT ФОРМАТ ДЛЯ РУЧНОЙ ВИЗУАЛИЗАЦИИ:
+================================================================================
+
+```dot
+digraph dependencies {
+  rankdir=TB;
+  node [shape=box, style=filled];
+  // Цвета узлов
+  __main__ [fillcolor=lightblue, label="__main__\nГлавный модуль"];
+  "__main__.GLOBAL_CONSTANT" [fillcolor=pink, label="__main__.GLOBAL_CONSTANT\nПеременная: GLOBAL_CONSTANT"];
+  "__main__.calculate_sum" [fillcolor=lightyellow, label="__main__.calculate_sum\nФункция: calculate_sum
+Функция..."];
+  "__main__.calculate_sum.a" [fillcolor=pink, label="__main__.calculate_sum.a\nЛокальная переменная: a"];
+  "__main__.calculate_sum.b" [fillcolor=pink, label="__main__.calculate_sum.b\nЛокальная переменная: b"];
+  "__main__.DataProcessor" [fillcolor=lightgreen, label="__main__.DataProcessor\nКласс: DataProcessor
+Класс для..."];
+  "__main__.DataProcessor.__init__" [fillcolor=lightyellow, label="__main__.DataProcessor.__init__\nФункция: __init__
+Функция без ..."];
+  "__main__.DataProcessor.__init__.self" [fillcolor=pink, label="__main__.DataProcessor.__init__.self\nЛокальная переменная: self"];
+  "__main__.DataProcessor.__init__.data" [fillcolor=pink, label="__main__.DataProcessor.__init__.data\nЛокальная переменная: data"];
+  "__main__.DataProcessor.process" [fillcolor=lightyellow, label="__main__.DataProcessor.process\nФункция: process
+Обработка дан..."];
+  "__main__.DataProcessor.process.self" [fillcolor=pink, label="__main__.DataProcessor.process.self\nЛокальная переменная: self"];
+  "__main__.DataProcessor.process.result" [fillcolor=pink, label="__main__.DataProcessor.process.result\nПеременная: result"];
+  "__main__.DataProcessor.process.processed" [fillcolor=pink, label="__main__.DataProcessor.process.processed\nПеременная: processed"];
+  "__main__.main" [fillcolor=lightyellow, label="__main__.main\nФункция: main
+Главная функция"];
+  "__main__.main.data" [fillcolor=pink, label="__main__.main.data\nПеременная: data"];
+  "__main__.main.processor" [fillcolor=pink, label="__main__.main.processor\nПеременная: processor"];
+  "__main__.main.results" [fillcolor=pink, label="__main__.main.results\nПеременная: results"];
+
+  // Зависимости
+  "__main__" -> "__main__.GLOBAL_CONSTANT";
+  "__main__" -> "__main__.main";
+  "__main__" -> "__main__.DataProcessor";
+  "__main__" -> "__main__.calculate_sum";
+  "__main__" -> "collections.defaultdict";
+  "__main__" -> "sys";
+  "__main__" -> "main";
+  "__main__" -> "os";
+  "__main__" -> "__name__";
+  "__main__.calculate_sum" -> "GLOBAL_CONSTANT";
+  "__main__.calculate_sum" -> "__main__.calculate_sum.a";
+  "__main__.calculate_sum" -> "a";
+  "__main__.calculate_sum" -> "__main__.calculate_sum.b";
+  "__main__.calculate_sum" -> "b";
+  "__main__.DataProcessor" -> "__main__.DataProcessor.__init__";
+  "__main__.DataProcessor" -> "__main__.DataProcessor.process";
+  "__main__.DataProcessor.__init__" -> "data";
+  "__main__.DataProcessor.__init__" -> "__main__.DataProcessor.__init__.self";
+  "__main__.DataProcessor.__init__" -> "__main__.DataProcessor.__init__.data";
+  "__main__.DataProcessor.process" -> "self";
+  "__main__.DataProcessor.process" -> "__main__.DataProcessor.process.processed";
+  "__main__.DataProcessor.process" -> "calculate_sum";
+  "__main__.DataProcessor.process" -> "__main__.DataProcessor.process.self";
+  "__main__.DataProcessor.process" -> "result.append";
+  "__main__.DataProcessor.process" -> "result";
+  "__main__.DataProcessor.process" -> "__main__.DataProcessor.process.result";
+  "__main__.DataProcessor.process" -> "processed";
+  "__main__.main" -> "DataProcessor";
+  "__main__.main" -> "results";
+  "__main__.main" -> "__main__.main.results";
+  "__main__.main" -> "__main__.main.data";
+  "__main__.main" -> "print";
+  "__main__.main" -> "processor.process";
+  "__main__.main" -> "__main__.main.processor";
+}
+```

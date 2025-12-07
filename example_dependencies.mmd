@@ -1,0 +1,61 @@
+```mermaid
+graph TD
+    __main__["__main__<br/>Главный модуль"]:::module
+    __main___GLOBAL_CONSTANT["__main__.GLOBAL_CONSTANT<br/>Переменная: GLOBAL_CONSTANT"]:::variable
+    __main___calculate_sum["__main__.calculate_sum<br/>Функция: calculate_sum"]:::function
+    __main___calculate_sum_a["__main__.calculate_sum.a<br/>Локальная переменная: a"]:::variable
+    __main___calculate_sum_b["__main__.calculate_sum.b<br/>Локальная переменная: b"]:::variable
+    __main___DataProcessor["__main__.DataProcessor<br/>Класс: DataProcessor"]:::class
+    __main___DataProcessor___init__["__main__.DataProcessor.__init__<br/>Функция: __init__"]:::function
+    __main___DataProcessor___init___self["__main__.DataProcessor.__init__.self<br/>Локальная переменная: self"]:::variable
+    __main___DataProcessor___init___data["__main__.DataProcessor.__init__.data<br/>Локальная переменная: data"]:::variable
+    __main___DataProcessor_process["__main__.DataProcessor.process<br/>Функция: process"]:::function
+    __main___DataProcessor_process_self["__main__.DataProcessor.process.self<br/>Локальная переменная: self"]:::variable
+    __main___DataProcessor_process_result["__main__.DataProcessor.process.result<br/>Переменная: result"]:::variable
+    __main___DataProcessor_process_processed["__main__.DataProcessor.process.processed<br/>Переменная: processed"]:::variable
+    __main___main["__main__.main<br/>Функция: main"]:::function
+    __main___main_data["__main__.main.data<br/>Переменная: data"]:::variable
+    __main___main_processor["__main__.main.processor<br/>Переменная: processor"]:::variable
+    __main___main_results["__main__.main.results<br/>Переменная: results"]:::variable
+
+    __main__ --> __main___GLOBAL_CONSTANT
+    __main__ --> __main___main
+    __main__ --> __main___DataProcessor
+    __main__ --> __main___calculate_sum
+    __main__ --> collections_defaultdict
+    __main__ --> sys
+    __main__ --> main
+    __main__ --> os
+    __main__ --> __name__
+    __main___calculate_sum --> GLOBAL_CONSTANT
+    __main___calculate_sum --> __main___calculate_sum_a
+    __main___calculate_sum --> a
+    __main___calculate_sum --> __main___calculate_sum_b
+    __main___calculate_sum --> b
+    __main___DataProcessor --> __main___DataProcessor___init__
+    __main___DataProcessor --> __main___DataProcessor_process
+    __main___DataProcessor___init__ --> data
+    __main___DataProcessor___init__ --> __main___DataProcessor___init___self
+    __main___DataProcessor___init__ --> __main___DataProcessor___init___data
+    __main___DataProcessor_process --> self
+    __main___DataProcessor_process --> __main___DataProcessor_process_processed
+    __main___DataProcessor_process --> calculate_sum
+    __main___DataProcessor_process --> __main___DataProcessor_process_self
+    __main___DataProcessor_process --> result_append
+    __main___DataProcessor_process --> result
+    __main___DataProcessor_process --> __main___DataProcessor_process_result
+    __main___DataProcessor_process --> processed
+    __main___main --> DataProcessor
+    __main___main --> results
+    __main___main --> __main___main_results
+    __main___main --> __main___main_data
+    __main___main --> print
+    __main___main --> processor_process
+    __main___main --> __main___main_processor
+
+    classDef module fill:#cde4ff,stroke:#333,stroke-width:2px
+    classDef class fill:#d4edda,stroke:#333,stroke-width:1px
+    classDef function fill:#fff3cd,stroke:#333,stroke-width:1px
+    classDef variable fill:#f8d7da,stroke:#333,stroke-width:1px
+    classDef import fill:#e2e3e5,stroke:#333,stroke-width:1px
+```
